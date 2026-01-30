@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-03T23:46:32 IST" name="Default suite" finished-at="2026-01-03T23:46:48 IST" duration-ms="16222">
+    <groups>
+    </groups>
+    <test started-at="2026-01-03T23:46:32 IST" name="Default test" finished-at="2026-01-03T23:46:48 IST" duration-ms="16222">
+      <class name="ShopperStack.ShopperStackTest">
+        <test-method signature="ShopperStackRegisterTest()[pri:0, instance:ShopperStack.ShopperStackTest@5bf0d49]" started-at="2026-01-03T23:46:32 IST" name="ShopperStackRegisterTest" finished-at="2026-01-03T23:46:48 IST" duration-ms="16184" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ShopperStackRegisterTest -->
+      </class> <!-- ShopperStack.ShopperStackTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
